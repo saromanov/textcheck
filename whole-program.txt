@@ -1,0 +1,18 @@
+6bd76255bbae8da2c8ef65eabfff851d1e6fbe1eaf4416ef1a818df06e6ebf99  bin/textcheck
+b30695744eba8d4cc1713fb6349de69c89160ccfcb21567ba00a4f187d5817f8  bin/unproved
+6bd76255bbae8da2c8ef65eabfff851d1e6fbe1eaf4416ef1a818df06e6ebf99  bin/recheck/base-proved
+b30695744eba8d4cc1713fb6349de69c89160ccfcb21567ba00a4f187d5817f8  bin/recheck/base-unproved
+e26e082f710b4c0526e7002038c37c47d4ddc64531ee4519dccc9ca720ac2126  bin/recheck/whole-proved
+6bf470f7a682bb072921b0611d46a1c01fa29de75136e51a4f05fc187e57253b  bin/recheck/whole-unproved
+recheck/base-proved stdin median, Q1, Q3 (ms) 97.17 93.37 102.21
+recheck/base-proved file median, Q1, Q3 (ms) 116.15 112.14 125.41
+recheck/base-unproved stdin median, Q1, Q3 (ms) 116.69 113.4 121.05
+recheck/base-unproved file median, Q1, Q3 (ms) 76.82 75.33 81.07
+recheck/whole-proved stdin median, Q1, Q3 (ms) 106.65 103.45 117.62
+recheck/whole-proved file median, Q1, Q3 (ms) 77.21 72.11 78.64
+recheck/whole-unproved stdin median, Q1, Q3 (ms) 118.64 111.83 124.23
+recheck/whole-unproved file median, Q1, Q3 (ms) 114.95 111.73 122.3
+rust stdin median, Q1, Q3 (ms) 80.54 77.21 83.09
+rust file median, Q1, Q3 (ms) 81.86 78.73 84.71
+recheck/rust-check-abort stdin median, Q1, Q3 (ms) 85.66 83.86 97.42
+recheck/rust-check-abort file median, Q1, Q3 (ms) 84.98 82.28 86.89

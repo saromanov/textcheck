@@ -1,0 +1,8 @@
+recheck/abort-yes stdin median, Q1, Q3 (ms) 82.54 80.64 91.82
+recheck/abort-yes file median, Q1, Q3 (ms) 85.83 80.76 88.8
+recheck/abort-no stdin median, Q1, Q3 (ms) 78.75 76.81 83.29
+recheck/abort-no file median, Q1, Q3 (ms) 79.41 77.72 87.86
+recheck/unwind-yes stdin median, Q1, Q3 (ms) 148.79 146.56 160.02
+recheck/unwind-yes file median, Q1, Q3 (ms) 151.88 146.37 157.1
+recheck/unwind-no stdin median, Q1, Q3 (ms) 79.25 77.33 80.94
+recheck/unwind-no file median, Q1, Q3 (ms) 79.76 77.19 85.55

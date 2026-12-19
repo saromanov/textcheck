@@ -1,0 +1,4 @@
+separate stdin median, Q1, Q3 (ms) 112.03 109.7 118.81
+separate file median, Q1, Q3 (ms) 110.88 108.68 119.37
+separate-unproved stdin median, Q1, Q3 (ms) 96.73 92.26 99.96
+separate-unproved file median, Q1, Q3 (ms) 96.77 91.26 99.89

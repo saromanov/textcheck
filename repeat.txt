@@ -1,0 +1,4 @@
+textcheck stdin median, Q1, Q3 (ms) 88.67 86.89 94.14
+textcheck file median, Q1, Q3 (ms) 104.71 104.08 109.02
+unproved stdin median, Q1, Q3 (ms) 106.14 105.03 108.94
+unproved file median, Q1, Q3 (ms) 69.43 68.19 73.65

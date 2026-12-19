@@ -1,0 +1,8 @@
+recheck/proved stdin median, Q1, Q3 (ms) 88.87 88.42 94.09
+recheck/proved file median, Q1, Q3 (ms) 106.99 105.99 116.26
+recheck/unproved stdin median, Q1, Q3 (ms) 107.98 106.89 117.22
+recheck/unproved file median, Q1, Q3 (ms) 69.79 69.49 71.29
+rust stdin median, Q1, Q3 (ms) 82.78 76.89 86.71
+rust file median, Q1, Q3 (ms) 76.02 75.51 82.7
+checked-rust stdin median, Q1, Q3 (ms) 144.62 142.0 157.2
+checked-rust file median, Q1, Q3 (ms) 143.04 142.34 153.21
